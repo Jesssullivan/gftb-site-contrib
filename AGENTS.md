@@ -18,6 +18,37 @@ with them.
   have not landed yet, follow the same rules by hand.
 - Pull requests land by squash.
 
+## Tool Bus Linear workspace, 2026-12-05
+
+Operator interview, December 5, 2026, TIN-3692 comment `76532b01`. These
+rules come before the older Linear guidance below.
+
+- Tool Bus work lives in Linear workspace `great-falls-tool-bus`, team `GRE`.
+  Tinyland `TIN` issues stay in tinyland. No `TIN` id goes into `GRE`.
+- No agent writes to `GRE` directly: no key, MCP server, connector or browser
+  session. Agents write only through the `linear-gftb` proxy. Until it ships,
+  agents draft and a person files.
+- Notes, logs and receipts stay on the owning tinyland issue or on this
+  branch, filed by `GRE` id. They never go to `GRE`.
+- Branch `<type>/gre-<n>-<slug>`. The PR body opens with `Linear: fixes
+  GRE-<n>`, `Linear: part of GRE-<n>` or `Linear: none` and a reason. Until `GRE`
+  issues exist, a new PR writes `Linear: none` and a reason and carries no
+  `TIN` id. A PR opened before 2026-12-05T19:20Z keeps its `TIN` id until it
+  lands, and the PR form check skips it.
+- Every write to `GRE` follows these rules:
+
+```
+Volunteers read this workspace. Write for them.
+File with a template. Fill the headings and add nothing.
+Title: at most 70 characters. Description: at most 120 words.
+Comment only to ask a question or report a block, in at most 40 words.
+Never write notes, receipts, logs, plans, file lists or ids from another tracker.
+Never add an "Agent notes" section.
+Never write "I" or name an agent, a model or the software you run in.
+Pull requests move status. Do not post it.
+Keep notes in your own tracker or on your fork.
+```
+
 ## Live workstreams and reassertion (operator ruling 2026-10-03)
 
 This file carries no status. Read status, goals and product shape from the
