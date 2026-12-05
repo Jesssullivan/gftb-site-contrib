@@ -31,8 +31,10 @@ rules come before the older Linear guidance below.
 - Notes, logs and receipts stay on the owning tinyland issue or on this
   branch, filed by `GRE` id. They never go to `GRE`.
 - Branch `<type>/gre-<n>-<slug>`. The PR body opens with `Linear: fixes
-  GRE-<n>`, `Linear: part of GRE-<n>` or `Linear: none` and a reason. Work
-  already in flight keeps its `TIN` id until the first `GRE` issue exists.
+  GRE-<n>`, `Linear: part of GRE-<n>` or `Linear: none` and a reason. Until `GRE`
+  issues exist, a new PR writes `Linear: none` and a reason and carries no
+  `TIN` id. A PR opened before 2026-12-05T19:20Z keeps its `TIN` id until it
+  lands, and the PR form check skips it.
 - Every write to `GRE` follows these rules:
 
 ```
